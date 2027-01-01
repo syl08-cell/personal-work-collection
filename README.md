@@ -1,5 +1,5 @@
 # my personal work collection 
-**STARTER_TIME**&nbsp;&nbsp;2026-11  
+**START_TIME**&nbsp;&nbsp;2026-11  
   
 I will put my code works into **my personal work collection**.  
 Almost every code is made by my hand,reflecting my mindset transformation.  
@@ -12,5 +12,5 @@ Others are works from luogu or leetcode
   
   
   
-If you want to contact me&nbsp;&nbsp;e-mail:3887334266@qq.com  
+If you want to contact me&nbsp;&nbsp;&nbsp;e-mail:3887334266@qq.com  
 undergraduate college:&nbsp;&nbsp;&nbsp;**TIANJIN UNIVERSITY**&nbsp;&nbsp;**China**
